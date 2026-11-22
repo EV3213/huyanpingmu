@@ -147,6 +147,9 @@ Windows 端从 1.2 起分成两个入口，共用一份配置（One install, two
 
 - 官网源码（Site source）：site/index.html，纯静态单页，含主题色演示。
 - 图标生成器（Icon generator）：tools/make_icons.py，改配色或图形后运行一次即可重出全平台图标、启动页 logo、商店特性图。
+- 依赖获取（Fetch dependencies）：tools/fetch_deps.py，从 PyPI 镜像下载 wheel 解压到 platforms/windows/libs（打包前跑一次；libs 不进仓库）。
+- 打包（Build zip）：tools/build_win_zip.py，把 platforms/windows（含 libs / runtime）打成 dist/EyeGuard-x.x-windows.zip。
+- 在线安装器（Online installer）：EyeGuard-Setup.cmd + tools/online_install.ps1，用户双击 cmd 即自动联网取最新版装上。
 - 商店文案（Store listings）：store/google-play.md、store/app-store.md，中英双语；隐私政策在 store/privacy-policy.md。
 
 ## 语音音色（Voice）
@@ -176,7 +179,7 @@ Windows 端从 1.2 起分成两个入口，共用一份配置（One install, two
 
 | 版本（Version） | 主要变化（Highlights） |
 |---|---|
-| 1.2 | Windows：家长端与学习端分离，学习端锁死只管休息，家长端密码进入、保存后秒级生效，新增今日专注统计。Android 同步升到 1.2：家长密码 + 前台应用场景识别 |
+| 1.2 | Windows：家长端与学习端分离，学习端锁死只管休息，家长端密码进入、保存后秒级生效，新增今日专注统计；安装包改为**一键在线安装器**（EyeGuard-Setup.cmd，2 KB，联网取最新版）并自带 Python 运行时与全部依赖。Android 同步升到 1.2：家长密码 + 前台应用场景识别 |
 | 1.1 | 场景识别（学习延后 / 娱乐 25 分钟 / 普通 30 分钟可调）、访问密码锁住改时间与退出、托盘显示版本号 |
 | 1.0 | 首个全平台版本：六端源码、10 套主题色 + 自定义取色、神经语音、官网与商店素材 |
 
@@ -186,12 +189,14 @@ Windows 端从 1.2 起分成两个入口，共用一份配置（One install, two
 
 ## 安装（Install）
 
-**Windows 推荐走这一步（Recommended）**：到 [Releases](https://github.com/EV3213/huyanpingmu/releases/latest) 下载 **EyeGuard-1.2-windows.zip**，解压到任意文件夹，双击里面的「安装到本机.bat」。也可以直接用仓库里的 [platforms/windows](platforms/windows) 文件夹，内容完全一样。
+**Windows 推荐走这一步（Recommended）**：下载 **[EyeGuard-Setup.cmd](https://github.com/EV3213/huyanpingmu/raw/main/EyeGuard-Setup.cmd)**（只有 2 KB），双击它——它会自动查询 GitHub 最新版本、下载、安装并启动。以后想升级，再双击一次就行，配置和使用统计都会保留。
 
-（Download the zip from Releases, unzip anywhere, run the installer bat inside. The folder in the repo is identical.）
+（Grab the 2 KB online installer, double-click it, and it fetches the latest build from GitHub, installs and starts it. Run it again any time to upgrade — settings and stats are kept.）
 
-1. 双击「安装到本机.bat」，按提示选择 1（中文）或 2（English）。
-   （Double-click the installer bat file and choose 1 for Chinese or 2 for English.）
+- 安装包自带 Python 运行时和全部依赖（opencv / numpy / pillow / pystray），电脑上不用预装任何东西，装完即用。
+- 不想联网装的话，也可以到 [Releases](https://github.com/EV3213/huyanpingmu/releases/latest) 下载 **EyeGuard-1.2-windows.zip**（64.8 MB），解压后双击里面的「安装到本机.bat」，效果一样。
+
+1. 双击 EyeGuard-Setup.cmd（Windows 若弹「已保护你的电脑」，点「更多信息 → 仍要运行」）。
 2. 安装完成后自动写入开机自启，下次开机自动运行（学习端）。
    （Auto-start is registered; the study app runs from the next boot.）
 3. 家长设置（Parent settings）：双击「家长端.bat」，第一次会要求设置家长密码。

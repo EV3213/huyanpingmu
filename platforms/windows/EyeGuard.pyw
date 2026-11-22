@@ -8,6 +8,14 @@
 import os
 import re
 import sys
+
+# ---------- 自带依赖 ----------
+# 安装目录下的 libs 优先于宿主 Python 环境：opencv / numpy / pillow / pystray 随程序走，
+# 不依赖系统里装了什么，WorkBuddy 之类的宿主升级也不会再把依赖弄丢。
+_LIBS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "libs")
+if os.path.isdir(_LIBS_DIR) and _LIBS_DIR not in sys.path:
+    sys.path.insert(0, _LIBS_DIR)
+
 import json
 import time
 import datetime

@@ -1,6 +1,10 @@
 eyeguard.log
 __pycache__/
 
+# 自带依赖与运行时体积太大，不进仓库（tools/fetch_deps.py 可重新生成 libs；runtime 从 python.org 下载）
+platforms/windows/libs/
+platforms/windows/runtime/
+
 # 签名密钥不进仓库
 *.jks
 *.keystore
