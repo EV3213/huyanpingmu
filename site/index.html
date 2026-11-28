@@ -383,9 +383,9 @@
             <span data-zh="查看源码" data-en="View source">查看源码</span>
           </a>
         </div>
-        <p class="hero-note" data-zh="Windows 双击即装、联网取最新版 · Android 扫码直装 · macOS / Linux 脚本安装 · iOS / iPadOS 需 Xcode"
-           data-en="Windows installs from one double-click and always pulls the latest build · Android installs from a QR code · macOS / Linux via script · iOS / iPadOS need Xcode">
-          Windows 双击即装、联网取最新版 · Android 扫码直装 · macOS / Linux 脚本安装 · iOS / iPadOS 需 Xcode
+        <p class="hero-note" data-zh="Windows 双击即装、联网取最新版 · Android 扫码直装 · macOS / Linux 脚本安装 · iOS / iPadOS 免费侧载"
+           data-en="Windows installs from one double-click and always pulls the latest build · Android installs from a QR code · macOS / Linux via script · iOS / iPadOS via free sideload">
+          Windows 双击即装、联网取最新版 · Android 扫码直装 · macOS / Linux 脚本安装 · iOS / iPadOS 免费侧载
         </p>
       </div>
 
@@ -494,9 +494,9 @@
         <h2 data-zh="同一套逻辑，在你每块屏幕上" data-en="One idea, on every screen you own">
           同一套逻辑，在你每块屏幕上
         </h2>
-        <p data-zh="Windows 双击一下就自己联网装好最新版；macOS / Linux 一条命令装完；安卓扫码直装；iOS / iPadOS 需要用 Xcode 编译一次。全部源码都在仓库里。"
-           data-en="On Windows one double-click installs the latest build; macOS / Linux take one command; Android installs from a QR code; iOS / iPadOS need one Xcode build. All source is in the repo.">
-          Windows 双击一下就自己联网装好最新版；macOS / Linux 一条命令装完；安卓扫码直装；iOS / iPadOS 需要用 Xcode 编译一次。全部源码都在仓库里。
+        <p data-zh="Windows 双击一下就自己联网装好最新版；macOS / Linux 一条命令装完；安卓扫码直装；iPhone / iPad 免费侧载，不用 Mac 也不用付费开发者账户。全部源码都在仓库里。"
+           data-en="On Windows one double-click installs the latest build; macOS / Linux take one command; Android installs from a QR code; iPhone / iPad sideload for free — no Mac, no paid developer account. All source is in the repo.">
+          Windows 双击一下就自己联网装好最新版；macOS / Linux 一条命令装完；安卓扫码直装；iPhone / iPad 免费侧载，不用 Mac 也不用付费开发者账户。全部源码都在仓库里。
         </p>
       </div>
 
@@ -567,13 +567,13 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.7-1.8-3.3-1.8-1.4-.1-2.7.8-3.4.8s-1.8-.8-3-.8c-1.5 0-2.9.9-3.7 2.3-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.7 2.3 2.9 2.2 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.2c.9-1.2 1.2-2.4 1.3-2.5-.1 0-2.5-1-2.7-3.5ZM14.3 5.6c.6-.8 1-1.8.9-2.8-.9.1-2 .6-2.7 1.4-.6.7-1.1 1.7-.9 2.7 1 .1 2-.5 2.7-1.3Z"/></svg>
             </span>
             <h3>iOS</h3>
-            <span class="tag alt" data-zh="需 Xcode" data-en="Needs Xcode">需 Xcode</span>
+            <span class="tag" data-zh="免费侧载" data-en="Free sideload">免费侧载</span>
           </div>
-          <p data-zh="SwiftUI + Vision 人脸，前台可用摄像头；后台改为本地通知（系统限制）。"
-             data-en="SwiftUI and Vision; camera works in the foreground, notifications in the background (iOS limit).">
-            SwiftUI + Vision 人脸，前台可用摄像头；后台改为本地通知（系统限制）。
+          <p data-zh="SwiftUI + Vision 人脸，前台可用摄像头；后台改为本地通知（系统限制）。云端编译免签 ipa，用自己的 Apple ID 签名即可装上，无需付费开发者账户。"
+             data-en="SwiftUI and Vision; camera in the foreground, notifications in the background (iOS limit). The cloud build produces an unsigned ipa — sign it with your own free Apple ID and sideload.">
+            SwiftUI + Vision 人脸，前台可用摄像头；后台改为本地通知（系统限制）。云端编译免签 ipa，用自己的 Apple ID 签名即可装上，无需付费开发者账户。
           </p>
-          <code>xcodegen generate &amp;&amp; open EyeGuard.xcodeproj</code>
+          <code><a href="docs/sideload-ios.md" style="color:inherit" target="_blank" rel="noopener">iOS 免费侧载教程 →</a></code>
         </div>
 
         <div class="platform">
@@ -582,13 +582,13 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3 4h18a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-7l1.6 2H8.4L10 19H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm2 2v11h14V6H5Z"/></svg>
             </span>
             <h3>iPadOS</h3>
-            <span class="tag alt" data-zh="需 Xcode" data-en="Needs Xcode">需 Xcode</span>
+            <span class="tag" data-zh="免费侧载" data-en="Free sideload">免费侧载</span>
           </div>
-          <p data-zh="独立 bundle，只面向 iPad，版心加宽到 820pt，横竖屏都适配。"
-             data-en="Separate bundle, iPad only, wider 820pt layout, both orientations.">
-            独立 bundle，只面向 iPad，版心加宽到 820pt，横竖屏都适配。
+          <p data-zh="独立 bundle，只面向 iPad，版心加宽到 820pt，横竖屏都适配。与 iPhone 版同一套免费侧载流程。"
+             data-en="Separate bundle, iPad only, wider 820pt layout, both orientations. Same free sideload flow as the iPhone build.">
+            独立 bundle，只面向 iPad，版心加宽到 820pt，横竖屏都适配。与 iPhone 版同一套免费侧载流程。
           </p>
-          <code>platforms/ipados/project.yml</code>
+          <code><a href="docs/sideload-ios.md" style="color:inherit" target="_blank" rel="noopener">iOS 免费侧载教程 →</a></code>
         </div>
       </div>
     </div>
@@ -713,12 +713,15 @@
           <code>sh platforms/macos/install.sh</code> · <code>sh platforms/linux/install.sh</code>
         </div>
         <div class="dl-note-item">
-          <b data-zh="iPhone / iPad" data-en="iPhone / iPad">iPhone / iPad</b>
-          <span data-zh="目前还没有现成安装包，需要 Mac + Xcode 自己编译一次；源码在 "
-                data-en="No ready-made package yet — needs a Mac with Xcode to build once. Source in ">
-            目前还没有现成安装包，需要 Mac + Xcode 自己编译一次；源码在
+          <b data-zh="iPhone / iPad（免费侧载）" data-en="iPhone / iPad (free sideload)">iPhone / iPad（免费侧载）</b>
+          <span data-zh="不用 Mac、不用付费开发者账户：GitHub 云端编译出免签 ipa，用自己的 Apple ID 通过爱思助手或 Sideloadly 签名装上。免费签名 7 天过期，重新签一次即可。完整教程见 "
+                data-en="No Mac, no paid developer account: the cloud build produces an unsigned ipa; sign it with your own free Apple ID via i4 or Sideloadly. Free signatures expire in 7 days — just re-sign. Full guide in ">
+            不用 Mac、不用付费开发者账户：GitHub 云端编译出免签 ipa，用自己的 Apple ID 通过爱思助手或 Sideloadly 签名装上。免费签名 7 天过期，重新签一次即可。完整教程见
           </span>
-          <a href="https://github.com/EV3213/huyanpingmu/tree/main/platforms" target="_blank" rel="noopener">platforms/</a>
+          <a href="docs/sideload-ios.md" target="_blank" rel="noopener" data-zh="「iOS 免费侧载教程」" data-en="“iOS free sideload guide”">「iOS 免费侧载教程」</a>
+          <span data-zh="，ipa 从 " data-en=", grab the ipa from ">，ipa 从 </span>
+          <a href="https://github.com/EV3213/huyanpingmu/actions/workflows/ios.yml" target="_blank" rel="noopener">Actions 页</a>
+          <span data-zh="的 Artifacts 下载。" data-en="page's Artifacts.">的 Artifacts 下载。</span>
         </div>
       </div>
 

@@ -46,13 +46,15 @@
 | Linux | platforms/linux | Python + 浏览器 kiosk / Tk | 可直接安装（installable） |
 | macOS | platforms/macos | Python + LaunchAgent | 可直接安装（installable） |
 | Android | platforms/android | Kotlin + CameraX + ML Kit | 已发布 APK（扫码即装） |
-| iOS | platforms/ios | SwiftUI + Vision | 需 Xcode 构建 |
-| iPadOS | platforms/ipados | SwiftUI + Vision（大屏适配） | 需 Xcode 构建 |
+| iOS | platforms/ios | SwiftUI + Vision | [免费侧载安装](docs/sideload-ios.md) |
+| iPadOS | platforms/ipados | SwiftUI + Vision（大屏适配） | [免费侧载安装](docs/sideload-ios.md) |
 | 共享素材 | platforms/assets | 视频 / 海报图 | — |
 
 每端都有独立 README，含安装/构建步骤和平台限制（Each platform ships its own README）.
 
 **Android 手机直接装（Install on Android right away）**：到 [Releases 页面](https://github.com/EV3213/huyanpingmu/releases/latest) 下载 **EyeGuard-1.2.apk**（41 MB，正式签名 v2，最低 Android 8.0），传到手机点开即可安装，不需要 Android Studio、不需要 Google 服务。首次安装需在系统里允许「安装未知应用」。1.2 起手机端也有**家长密码**（改时长、换主题、停止监控都要密码）和**场景识别**（学习中不打断、娱乐 25 分钟，需授予「使用情况访问」）。
+
+**iPhone / iPad 免费安装（Install on iPhone / iPad for free）**：不需要 Mac、不需要付费开发者账户。GitHub Actions 云端编译出**免签 ipa**，用你自己的 Apple ID（免费）通过爱思助手 / Sideloadly 签名侧载即可，详见 **[iOS 免费侧载教程](docs/sideload-ios.md)**。注意免费签名 7 天过期，到期重新签一次就行；想彻底不折腾需 TestFlight（¥688/年）。
 
 ## 功能（Features）
 
