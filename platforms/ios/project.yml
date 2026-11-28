@@ -47,5 +47,6 @@ targets:
           - UIInterfaceOrientationLandscapeLeft
           - UIInterfaceOrientationLandscapeRight
         NSCameraUsageDescription: 用前置摄像头在本机判断你是否在看屏幕，画面不会保存或上传。
+        ITSAppUsesNonExemptEncryption: false
         UIRequiredDeviceCapabilities:
-          - armv7
+          - arm64
